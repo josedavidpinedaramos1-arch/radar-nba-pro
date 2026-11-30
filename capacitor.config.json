@@ -1,0 +1,8 @@
+{
+  "appId": "com.radar.nbapro",
+  "appName": "Radar NBA Pro",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
